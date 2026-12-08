@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2143">
+  <meta name="description" content="Entenda Nominativ, Akkusativ, Dativ e Genitiv com explicações em português, exemplos práticos e exercícios. Guia visual de gramática alemã para brasileiros.">
+  <title>Os 4 Casos do Alemão | Gramática Essencial para Brasileiros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b2143;--navy2:#102d58;--yellow:#ffcc18;--cream:#fff8e9;--white:#fff;--muted:#d7e0ef;--green:#20a53b}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--navy);color:#fff;font-family:"DM Sans",Arial,sans-serif;line-height:1.55}
+    a{color:inherit}
+    .wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .topbar{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}
+    .flag{display:flex;width:42px;height:28px;overflow:hidden;border-radius:3px;box-shadow:0 2px 8px #0004}
+    .flag i{flex:1}.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:#d20d19}.flag i:nth-child(3){background:#ffcf19}
+    .brand small{display:block;color:#b9c8df;font-size:11px;letter-spacing:.12em}
+    .sales-layout{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(360px,.82fr);gap:34px;align-items:start;padding:26px 0 10px}.sales-content{min-width:0}.sales-content>.wrap{width:100%}.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px;align-items:center;padding:28px 0 30px}
+    .cover-wrap{position:relative;max-width:440px;margin:auto}
+    .cover-wrap:before{content:"";position:absolute;inset:12% -10% 4%;background:radial-gradient(ellipse,#1d5ca4aa,transparent 68%);filter:blur(24px);z-index:0}
+    .cover{position:relative;z-index:1;width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 25px 50px #0008}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:#09234a;padding:7px 14px;border-radius:999px;font-weight:900;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-family:Montserrat,Arial,sans-serif;font-size:clamp(36px,5vw,62px);line-height:1.03;letter-spacing:-.045em;margin:18px 0 8px;font-weight:900}
+    h1 span{color:var(--yellow);display:block}
+    .subtitle{font-size:clamp(20px,2.2vw,27px);font-weight:800;font-style:italic;margin:0 0 18px}
+    .lead{font-size:19px;color:#e1e8f3;max-width:560px;margin:0 0 22px}
+    .checks{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:11px}
+    .checks li{display:flex;align-items:flex-start;gap:12px;font-weight:600}
+    .check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;display:grid;place-items:center;background:var(--yellow);color:#09234a;font-weight:900}
+    .cta{display:inline-flex;justify-content:center;align-items:center;gap:10px;background:var(--yellow);color:#081d3a;text-decoration:none;font-weight:900;padding:16px 25px;border-radius:999px;box-shadow:0 9px 25px #ffcc1840;transition:transform .2s,box-shadow .2s}
+    .cta:hover{transform:translateY(-2px);box-shadow:0 13px 30px #ffcc1855}
+    .cta small{font-size:12px;font-weight:700;display:block}
+    .price-note{font-size:15px;color:#fff;margin:12px 0 0;font-weight:800}.price-note strong{color:var(--yellow);font-size:25px;display:inline-block;margin-left:5px}
+    .banner{margin:22px 0 46px;background:var(--yellow);color:#0b2143;text-align:center;padding:16px 24px;border-radius:16px;transform:rotate(-.7deg);font-family:Montserrat,sans-serif;font-weight:900;font-size:clamp(18px,2.5vw,27px);line-height:1.25}
+    .section{padding:20px 0 54px}
+    .section h2{font-family:Montserrat,sans-serif;font-size:clamp(25px,3vw,36px);line-height:1.15;margin:0 0 12px}
+    .section-intro{color:#d8e2f1;margin:0 0 26px;max-width:760px}
+    .previews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .preview{background:var(--cream);color:#15233a;border-radius:14px;padding:10px;box-shadow:0 12px 28px #0003;overflow:hidden;cursor:zoom-in;border:1px solid #ffffff20;transition:transform .2s,box-shadow .2s}
+    .preview:hover{transform:translateY(-4px);box-shadow:0 16px 34px #0005}
+    .preview img{display:block;width:100%;height:290px;object-fit:contain;object-position:top;background:#f8f1e4;border-radius:8px}
+    .preview:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+    .preview strong{display:block;padding:12px 7px 4px;font-size:15px}
+    .preview p{margin:0;padding:0 7px 8px;font-size:13px;color:#48566a}
+    .learning{margin:4px 0 52px;padding:26px;border:1px solid #ffffff42;border-radius:20px;background:linear-gradient(135deg,#102d58,#0b2143)}
+    .learning h2{color:var(--yellow);font-family:Montserrat,sans-serif;margin:0 0 22px;font-size:27px}
+    .learn-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:0}
+    .learn-item{min-width:0;min-height:112px;text-align:center;padding:10px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid #ffffff50}
+    .learn-item:last-child{border-right:0}
+    .learn-icon{width:62px;height:62px;color:var(--yellow);display:grid;place-items:center;margin:0 auto 9px;flex:0 0 62px}
+    .learn-icon svg{width:54px;height:54px;display:block;fill:none;stroke:currentColor;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+    .learn-item strong{display:block;line-height:1.25;margin-top:0;max-width:230px;font-size:15px}
+    @media(min-width:801px){.learn-item{min-height:128px}.learning{padding:28px 30px}.learning h2{margin-bottom:24px}}
+    .guarantee{display:flex;align-items:center;justify-content:flex-start;gap:25px;padding:4px 0 38px;max-width:850px}
+    .seal{display:block;width:128px;height:107px;flex:0 0 128px;object-fit:contain;filter:drop-shadow(0 5px 8px #0005)}
+    .guarantee-copy{flex:1}
+    .guarantee-copy h2{color:var(--yellow);font-family:Montserrat,sans-serif;margin:0 0 5px;font-size:25px}
+    .guarantee-copy p{margin:0;color:#e0e8f3;max-width:640px}
+    .gallery-modal{position:fixed;inset:0;z-index:1000;background:rgba(2,10,24,.94);display:none;align-items:center;justify-content:center;padding:24px}
+    .gallery-modal.is-open{display:flex}
+    .modal-panel{position:relative;width:min(100%,980px);height:min(92vh,900px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+    .modal-image{max-width:100%;max-height:calc(100% - 64px);object-fit:contain;border-radius:8px;background:#fff;box-shadow:0 18px 55px #0008}
+    .modal-caption{color:#fff;text-align:center;font-weight:700}
+    .modal-close,.modal-nav{border:1px solid #ffffff70;background:#102d58;color:#fff;border-radius:50%;width:44px;height:44px;font-size:25px;cursor:pointer;display:grid;place-items:center}
+    .modal-close{position:absolute;right:0;top:0}
+    .modal-nav{position:absolute;top:50%;transform:translateY(-50%)}
+    .modal-prev{left:0}.modal-next{right:0}
+    body.modal-open{overflow:hidden}
+    .guarantee h2{color:var(--yellow);font-family:Montserrat,sans-serif;margin:0 0 5px;font-size:25px}
+    .guarantee p{margin:0;color:#e0e8f3;max-width:640px}
+    .checkout-area{padding:0;background:transparent}.checkout-sticky{position:sticky;top:18px;align-self:start;padding:0 0 24px}
+    .checkout-card{max-width:650px;margin:0 auto;background:#fff;color:#172033;border-radius:18px;padding:22px;box-shadow:0 18px 55px #0005}.checkout-card h2{font-family:Montserrat,sans-serif;font-size:23px;line-height:1.2;margin:0 0 6px;color:#10203a}.checkout-card .checkout-sub{margin:0 0 18px;color:#667085;font-size:14px}.checkout-price{font-family:Montserrat,sans-serif;font-size:25px;font-weight:900;color:#10203a;margin:4px 0 12px}.checkout-price span{color:#b27b00}.hotmart-embed{min-height:620px;width:100%;overflow:visible}.hotmart-embed iframe{max-width:100%}
+    .price-box{text-align:center;padding:22px 10px 18px}
+    .price-box .label{font-size:14px;color:#5b6574}
+    .price{font-family:Montserrat,sans-serif;font-size:clamp(36px,6vw,48px);font-weight:900;line-height:1.2;color:#101b2d}
+    .price span{font-size:16px}
+    .installments{font-weight:700;color:#28354a;margin-top:5px}
+    .fields{display:grid;gap:12px;margin:12px 0 20px}
+    .fields label{font-size:13px;font-weight:700;color:#3b4555}
+    .fields input{width:100%;padding:13px 14px;margin-top:5px;border:1px solid #cbd1da;border-radius:9px;font:inherit;color:#172033;background:#fff}
+    .checkout-benefits{display:grid;gap:8px;margin:8px 0 18px;color:#354052;font-size:14px}
+    .checkout-benefits p{margin:0}
+    .payment-options{display:grid;gap:8px}
+    .payment{border:1px solid #d7dce4;border-radius:9px;padding:12px 14px;color:#354052;background:#f9fafb;font-size:14px}
+    .buy{display:flex;width:100%;justify-content:center;align-items:center;text-align:center;background:var(--green);color:#fff;text-decoration:none;padding:17px;border-radius:9px;font-size:19px;font-weight:900;margin-top:22px;box-shadow:0 6px 16px #20a53b30}
+    .buy:hover{background:#168a2d}
+    .secure{text-align:center;color:#778092;font-size:12px;margin:14px 0 0}
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:22px 0 42px}
+    .trust-item{display:flex;gap:10px;align-items:center}
+    .trust-icon{width:34px;height:34px;flex:0 0 34px;color:#fff;display:grid;place-items:center}
+    .trust-icon svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .trust strong{display:block;font-size:14px}
+    .trust small{display:block;color:#c5d2e4;font-size:12px;line-height:1.3}
+
+    .faq-section{background:#fbf8f3;color:#101d2d;padding:68px 0 74px;margin-top:24px}
+    .faq-inner{width:min(100% - 40px,900px);margin:0 auto}
+    .faq-heading{text-align:center;margin:0 0 10px;font-family:Montserrat,sans-serif;font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.035em;color:#101d2d}
+    .faq-intro{text-align:center;color:#596477;margin:0 0 42px;font-size:16px}
+    .faq-list{display:grid;gap:16px}
+    .faq-item{background:#fff;border:1px solid #e8e8e8;border-radius:16px;overflow:hidden;box-shadow:0 2px 8px #15233a08}
+    .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:21px 24px;font-weight:800;font-size:17px;color:#142235}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary:after{content:"";width:9px;height:9px;flex:0 0 9px;border-right:2px solid #e7ad00;border-bottom:2px solid #e7ad00;transform:rotate(45deg);transition:transform .2s;margin:0 5px 5px 0}
+    .faq-item[open] summary:after{transform:rotate(225deg);margin:6px 5px 0 0}
+    .faq-answer{padding:0 24px 22px;color:#536073;font-size:15px;line-height:1.65;max-width:800px}
+    .faq-item summary:focus-visible{outline:3px solid #ffcc18;outline-offset:-4px;border-radius:14px}
+    .faq-cta{margin:34px auto 0;padding:30px 24px;text-align:center;border:1px solid #ffffff35;border-radius:18px;background:linear-gradient(135deg,#102b50,#071a34);color:#fff;box-shadow:0 12px 30px #071a3418}
+    .faq-cta h3{font-family:Montserrat,sans-serif;font-size:clamp(22px,3vw,30px);line-height:1.2;margin:0 0 10px;color:#fff}
+    .faq-cta p{max-width:650px;margin:0 auto 20px;color:#e0e8f3;font-size:15px;line-height:1.6}
+    .faq-cta .faq-buy{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-width:min(100%,320px);padding:16px 28px;border-radius:10px;background:#20a53b;color:#fff;text-decoration:none;font-weight:900;font-size:18px;box-shadow:0 7px 18px #20a53b35;transition:transform .18s,background .18s}
+    .faq-cta .faq-buy:hover{background:#168a2d;transform:translateY(-2px)}
+    .faq-cta .faq-buy:focus-visible{outline:3px solid #ffcc18;outline-offset:4px}
+    .faq-cta .faq-cta-note{margin:13px 0 0;font-size:12px;color:#c5d2e4}.faq-price{font-family:Montserrat,sans-serif;font-size:26px!important;font-weight:900;color:#ffcc18!important;margin:0 auto 16px!important}
+    @media(max-width:600px){.faq-section{padding:48px 0 54px}.faq-inner{width:calc(100% - 30px)}.faq-intro{margin-bottom:28px}.faq-item summary{padding:18px;font-size:15px}.faq-answer{padding:0 18px 18px;font-size:14px}}
+    footer{border-top:1px solid #ffffff24;padding:20px 0 28px;text-align:center;color:#aebdd2;font-size:12px}
+    @media(max-width:900px){
+      .sales-layout{grid-template-columns:1fr;gap:22px}
+      .checkout-sticky{position:static;grid-row:2}
+      .checkout-card{max-width:680px}
+    }
+    @media(max-width:800px){
+      .wrap{width:min(100% - 30px,600px)}
+      .hero{grid-template-columns:1fr;gap:28px;padding:34px 0 24px}
+      .cover-wrap{max-width:330px}
+      .hero-copy{text-align:left}
+      .lead{font-size:17px}
+      .previews{grid-template-columns:1fr;gap:14px}
+      .preview{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:10px}
+      .preview img{height:180px;grid-row:span 2}
+      .preview strong{padding:10px 6px 0}
+      .preview p{padding:0 6px 8px}
+      .learn-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:0}
+      .learn-item{padding:18px 12px;min-height:132px}
+      .learn-icon{width:58px;height:58px;flex-basis:58px;margin-bottom:8px}
+      .learn-icon svg{width:50px;height:50px}
+      .learn-item:nth-child(2){border-right:0}
+      .learn-item:nth-child(3),.learn-item:nth-child(4){border-top:1px solid #ffffff30}
+      .learn-item strong{max-width:190px}
+      .guarantee{align-items:center;gap:16px}
+      .seal{width:112px;height:94px;flex-basis:112px}
+      .guarantee-copy h2{font-size:20px}
+      .gallery-modal{padding:12px}
+      .modal-nav{width:38px;height:38px;font-size:20px}
+      .trust{grid-template-columns:repeat(2,1fr);gap:18px}
+      .banner{margin:16px 0 34px}
+      .checkout-card{padding:18px}
+    }
+    @media(max-width:420px){
+      .trust{grid-template-columns:1fr 1fr}
+      .trust-item{align-items:flex-start}
+      .guarantee-copy h2{font-size:19px}
+      .guarantee-copy p{font-size:14px}
+    }
+
+    .bonus-section{margin:0 auto 46px;padding:26px 28px;border:1px solid rgba(255,204,24,.55);border-radius:18px;background:linear-gradient(135deg,#102d58,#0b2143);box-shadow:0 12px 28px #0003}
+    .bonus-kicker{display:inline-block;background:var(--yellow);color:#0b2143;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    .bonus-section h2{font-family:Montserrat,sans-serif;color:#fff;font-size:clamp(24px,3vw,32px);line-height:1.15;margin:12px 0 8px}
+    .bonus-intro{color:#dbe5f3;margin:0 0 20px}
+    .bonus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .bonus-card{display:flex;align-items:center;gap:15px;padding:18px;background:#fff8e9;color:#10264a;border-radius:13px;min-height:112px}
+    .bonus-icon{width:52px;height:52px;flex:0 0 52px;border-radius:13px;background:#ffcc18;color:#0b2143;display:grid;place-items:center;font-size:27px;font-weight:900}
+    .bonus-card strong{display:block;font-family:Montserrat,sans-serif;font-size:17px;line-height:1.2;margin-bottom:5px}
+    .bonus-card p{margin:0;color:#43516a;font-size:14px;line-height:1.4}
+    @media(max-width:800px){.bonus-section{padding:22px 18px}.bonus-grid{grid-template-columns:1fr}.bonus-card{min-height:96px}}
+
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap brand">
+      <span class="flag" aria-label="Bandeira da Alemanha"><i></i><i></i><i></i></span>
+      <span>GRAMÁTICA ESSENCIAL <small>PARA BRASILEIROS • A1–A2</small></span>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap sales-layout">
+    <div class="sales-content">
+    <section class="wrap hero">
+      <div class="cover-wrap">
+        <img class="cover" src="assets/capa-os-4-casos.png" alt="Capa do ebook Os 4 Casos do Alemão">
+      </div>
+      <div class="hero-copy">
+        <span class="eyebrow">Guia visual • A1–A2</span>
+        <h1>Os 4 Casos <span>do Alemão</span></h1>
+        <p class="subtitle">Die vier Fälle</p>
+        <p class="lead">O guia visual e prático que ajuda você a entender e usar os quatro casos do alemão — sem precisar decorar tabelas intermináveis.</p>
+        <ul class="checks">
+          <li><span class="check">✓</span>Explicações claras e diretas em português</li>
+          <li><span class="check">✓</span>Exemplos em alemão com tradução</li>
+          <li><span class="check">✓</span>Exercícios práticos com gabarito comentado</li>
+          <li><span class="check">✓</span>Abordagem pensada especialmente para brasileiros</li>
+        </ul>
+        <a class="cta" href="#comprar">QUERO MEU E-BOOK AGORA <span>→</span></a>
+        <p class="price-note">Apenas <strong>R$ 14,90</strong></p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="banner">Chegou a hora de entender os 4 casos do alemão sem decorar tabelas intermináveis!</div>
+    </div>
+
+
+    <section class="wrap bonus-section" aria-label="Bônus inclusos">
+      <span class="bonus-kicker">E tem mais: bônus especiais</span>
+      <h2>Você também recebe 2 bônus para reforçar seu aprendizado!</h2>
+      <p class="bonus-intro">Além do e-book principal, você terá materiais extras para revisar e praticar os quatro casos do alemão.</p>
+      <div class="bonus-grid">
+        <article class="bonus-card">
+          <div class="bonus-icon" aria-hidden="true">✧</div>
+          <div><strong>Bônus 1 — Mapa mental</strong><p>Um mapa mental para visualizar e revisar a lógica dos quatro casos de forma organizada.</p></div>
+        </article>
+        <article class="bonus-card">
+          <div class="bonus-icon" aria-hidden="true">✓</div>
+          <div><strong>Bônus 2 — Exercícios extras</strong><p>Mais exercícios para treinar, fixar o conteúdo e ganhar confiança na aplicação dos casos.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <h2>Veja um pouco do conteúdo do ebook</h2>
+      <p class="section-intro">Conheça a proposta visual do material e veja como os casos são apresentados de forma organizada, com perguntas em português e exemplos para facilitar a compreensão.</p>
+      <div class="previews" aria-label="Pré-visualizações do ebook">
+        <article class="preview" tabindex="0" role="button" data-gallery="0" aria-label="Ampliar prévia 1">
+          <img src="assets/previa-1.jpg" alt="Prévia do ebook: visão geral dos quatro casos">
+          <strong>Entenda a lógica dos quatro casos</strong>
+          <p>Quem faz a ação? O que recebe? Para quem? De quem?</p>
+        </article>
+        <article class="preview" tabindex="0" role="button" data-gallery="1" aria-label="Ampliar prévia 2">
+          <img src="assets/previa-2.jpg" alt="Prévia do ebook: explicação visual dos casos">
+          <strong>Aprenda passo a passo</strong>
+          <p>Observe a função de cada palavra dentro da frase.</p>
+        </article>
+        <article class="preview" tabindex="0" role="button" data-gallery="2" aria-label="Ampliar prévia 3">
+          <img src="assets/previa-3.jpg" alt="Prévia do ebook: exemplos e exercícios">
+          <strong>Pratique o que aprendeu</strong>
+          <p>Fixe o conteúdo com exemplos e atividades.</p>
+        </article>
+        <article class="preview" tabindex="0" role="button" data-gallery="3" aria-label="Ampliar prévia 4">
+          <img src="assets/previa-4.jpg" alt="Prévia do ebook: conteúdo didático">
+          <strong>Visualize as explicações</strong>
+          <p>Conteúdo organizado para facilitar a revisão.</p>
+        </article>
+        <article class="preview" tabindex="0" role="button" data-gallery="4" aria-label="Ampliar prévia 5">
+          <img src="assets/previa-5.jpg" alt="Prévia do ebook: páginas do material">
+          <strong>Consulte quando precisar</strong>
+          <p>Um material visual para acompanhar seus estudos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap learning">
+      <h2>Você vai aprender:</h2>
+      <div class="learn-grid">
+        <div class="learn-item"><div class="learn-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Livro aberto"><path d="M7 13.5c9-3 17-1.8 25 4.2v37c-8-6-16-7.2-25-4.2z"/><path d="M57 13.5c-9-3-17-1.8-25 4.2v37c8-6 16-7.2 25-4.2z"/><path d="M32 17.7v37"/><path d="M13 21c5-1.2 10-.4 14 2.1M13 29c5-1.2 10-.4 14 2.1M13 37c5-1.2 10-.4 14 2.1M51 21c-5-1.2-10-.4-14 2.1M51 29c-5-1.2-10-.4-14 2.1M51 37c-5-1.2-10-.4-14 2.1"/></svg></div><strong>A lógica de cada caso</strong></div>
+        <div class="learn-item"><div class="learn-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Setas de transformação"><path d="M8 22h43l-9-9m9 9-9 9"/><path d="M56 42H13l9 9m-9-9 9-9"/></svg></div><strong>Como os artigos mudam em alemão</strong></div>
+        <div class="learn-item"><div class="learn-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Engrenagem"><path d="M27 6h10l2 7a21 21 0 0 1 5 2l6-3 7 7-3 6a21 21 0 0 1 2 5l7 2v10l-7 2a21 21 0 0 1-2 5l3 6-7 7-6-3a21 21 0 0 1-5 2l-2 7H27l-2-7a21 21 0 0 1-5-2l-6 3-7-7 3-6a21 21 0 0 1-2-5l-7-2V30l7-2a21 21 0 0 1 2-5l-3-6 7-7 6 3a21 21 0 0 1 5-2z" transform="translate(2 0) scale(.94)"/><circle cx="32" cy="32" r="9"/></svg></div><strong>A função de cada palavra na frase</strong></div>
+        <div class="learn-item"><div class="learn-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Alvo"><circle cx="29" cy="35" r="21"/><circle cx="29" cy="35" r="13"/><circle cx="29" cy="35" r="5"/><path d="M32 32 54 10m-10 1h10v10"/><path d="m48 9 7 1 1 7"/></svg></div><strong>Como aplicar a gramática em situações reais</strong></div>
+      </div>
+    </section>
+
+    <section class="wrap guarantee">
+      <img class="seal" src="assets/selo-garantia-7-dias.png" alt="Garantia de 7 dias incondicional">
+      <div class="guarantee-copy">
+        <h2>Garantia de 7 dias</h2>
+        <p>Teste o material por 7 dias. Se não ficar satisfeito, você recebe 100% do seu dinheiro de volta, sem burocracia.</p>
+      </div>
+    </section>
+
+    </div><!-- /.sales-content -->
+    <aside class="checkout-area checkout-sticky" id="comprar" aria-label="Checkout seguro Hotmart">
+      <div class="checkout-card">
+        <h2>Garanta seu ebook</h2>
+        <p class="checkout-price">Apenas <span>R$ 14,90</span></p>
+        <p class="checkout-sub">Preencha seus dados abaixo para concluir sua compra com segurança.</p>
+        <div id="inline_checkout" class="hotmart-embed" aria-live="polite">
+          <p style="padding:18px;text-align:center;color:#526071">Carregando checkout seguro da Hotmart…</p>
+        </div>
+      </div>
+    </aside>
+    </div><!-- /.sales-layout -->
+
+
+    <section class="faq-section" id="perguntas-frequentes" aria-labelledby="faq-title">
+      <div class="faq-inner">
+        <h2 class="faq-heading" id="faq-title">Perguntas Frequentes</h2>
+        <p class="faq-intro">Tire suas dúvidas antes de garantir o seu exemplar.</p>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Como recebo o acesso ao e-book e aos bônus?</summary>
+            <div class="faq-answer">Após a confirmação do pagamento, você recebe um e-mail da Hotmart com as instruções para acessar seu material digital. Confira também sua caixa de spam ou promoções, caso a mensagem não apareça na caixa de entrada.</div>
+          </details>
+          <details class="faq-item">
+            <summary>O material é físico ou digital?</summary>
+            <div class="faq-answer">O material é 100% digital. Você poderá acessar o e-book em dispositivos compatíveis, como celular, tablet ou computador.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Para qual nível de alemão este guia é indicado?</summary>
+            <div class="faq-answer">O guia foi desenvolvido especialmente para brasileiros que estão nos níveis iniciais A1 e A2 e querem compreender melhor a lógica dos quatro casos do alemão.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso conhecer gramática alemã para entender o conteúdo?</summary>
+            <div class="faq-answer">Não. As explicações são apresentadas em português, com perguntas orientadoras, exemplos em alemão e traduções para ajudar você a entender a função de cada palavra na frase.</div>
+          </details>
+          <details class="faq-item">
+            <summary>O e-book inclui exercícios e respostas?</summary>
+            <div class="faq-answer">Sim. O material inclui exemplos práticos, exercícios e gabarito comentado para você praticar e revisar o conteúdo.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Como funciona a garantia de 7 dias?</summary>
+            <div class="faq-answer">Você tem o prazo de 7 dias após a compra para avaliar o material. Se decidir que ele não é adequado para você, poderá solicitar o reembolso pelos canais da Hotmart, conforme as condições e os procedimentos da plataforma.</div>
+          </details>
+        </div>
+        <div class="faq-cta">
+          <h3>Pronto para entender de vez os 4 casos do alemão?</h3>
+          <p>Comece agora a aprender com explicações visuais, exemplos traduzidos e exercícios práticos pensados para brasileiros.</p>
+          <p class="faq-price">Apenas R$ 14,90</p>
+          <a class="faq-buy" href="https://pay.hotmart.com/D108737866L" target="_blank" rel="noopener noreferrer">QUERO MEU E-BOOK AGORA</a>
+          <p class="faq-cta-note">Compra segura pela Hotmart · Garantia de 7 dias</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap trust" aria-label="Informações de confiança">
+      <div class="trust-item"><span class="trust-icon"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="8" y="16" width="20" height="16" rx="2"/><path d="M12 16v-5a6 6 0 0 1 12 0v5M18 22v5"/></svg></span><span><strong>Compra segura</strong><small>Ambiente protegido<br>pela Hotmart</small></span></div>
+      <div class="trust-item"><span class="trust-icon"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8z"/><path d="M12 18l4 4 8-9"/></svg></span><span><strong>Privacidade</strong><small>Seus dados<br>são confidenciais</small></span></div>
+      <div class="trust-item"><span class="trust-icon"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="7" width="30" height="22" rx="2"/><path d="M4 9l14 11L32 9"/></svg></span><span><strong>Acesso imediato</strong><small>Receba o ebook<br>no seu e-mail</small></span></div>
+      <div class="trust-item"><span class="trust-icon"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14"/><path d="M10 18l5 5 11-12"/></svg></span><span><strong>Conteúdo aprovado</strong><small>Material revisado<br>e de qualidade</small></span></div>
+    </section>
+  </main>
+
+  <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Visualização ampliada do ebook">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Fechar visualização">×</button>
+      <button class="modal-nav modal-prev" type="button" aria-label="Imagem anterior">‹</button>
+      <img class="modal-image" id="modalImage" src="" alt="">
+      <div class="modal-caption" id="modalCaption"></div>
+      <button class="modal-nav modal-next" type="button" aria-label="Próxima imagem">›</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Gilson Leite • Os 4 Casos do Alemão — Gramática essencial para brasileiros</div>
+  </footer>
+  <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+  <script>
+    // Checkout incorporado oficial da Hotmart. O formulário real é carregado pela plataforma.
+    window.addEventListener("load", function () {
+      const mount = document.getElementById("inline_checkout");
+      if (!mount) return;
+      if (typeof checkoutElements === "undefined") {
+        mount.innerHTML = '<p style="padding:18px;text-align:center;color:#9b1c1c">Não foi possível carregar o checkout agora. <a href="https://pay.hotmart.com/D108737866L" target="_blank" rel="noopener">Clique aqui para abrir o checkout seguro da Hotmart.</a></p>';
+        return;
+      }
+      try {
+        const hotmartCheckout = checkoutElements.init("inlineCheckout", { offer: "126oqq2i" });
+        hotmartCheckout.mount("#inline_checkout");
+      } catch (error) {
+        mount.innerHTML = '<p style="padding:18px;text-align:center;color:#9b1c1c">O checkout não carregou nesta tentativa. <a href="https://pay.hotmart.com/D108737866L" target="_blank" rel="noopener">Abrir checkout seguro da Hotmart</a>.</p>';
+      }
+    });
+  </script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    (() => {
+      const slides = [
+        {src:"assets/previa-1.jpg", title:"Entenda a lógica dos quatro casos"},
+        {src:"assets/previa-2.jpg", title:"Aprenda passo a passo"},
+        {src:"assets/previa-3.jpg", title:"Pratique o que aprendeu"},
+        {src:"assets/previa-4.jpg", title:"Visualize as explicações"},
+        {src:"assets/previa-5.jpg", title:"Consulte quando precisar"}
+      ];
+      const modal = document.getElementById("galleryModal");
+      const image = document.getElementById("modalImage");
+      const caption = document.getElementById("modalCaption");
+      let current = 0;
+      let lastFocus = null;
+      function show(index) {
+        current = (index + slides.length) % slides.length;
+        image.src = slides[current].src;
+        image.alt = slides[current].title;
+        caption.textContent = `${slides[current].title} • ${current + 1} de ${slides.length}`;
+      }
+      function open(index) {
+        lastFocus = document.activeElement;
+        show(index);
+        modal.classList.add("is-open");
+        document.body.classList.add("modal-open");
+        modal.querySelector(".modal-close").focus();
+      }
+      function close() {
+        modal.classList.remove("is-open");
+        document.body.classList.remove("modal-open");
+        if (lastFocus) lastFocus.focus();
+      }
+      document.querySelectorAll(".preview[data-gallery]").forEach(card => {
+        card.addEventListener("click", () => open(Number(card.dataset.gallery)));
+        card.addEventListener("keydown", event => {
+          if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(Number(card.dataset.gallery)); }
+        });
+      });
+      modal.querySelector(".modal-close").addEventListener("click", close);
+      modal.querySelector(".modal-prev").addEventListener("click", () => show(current - 1));
+      modal.querySelector(".modal-next").addEventListener("click", () => show(current + 1));
+      modal.addEventListener("click", event => { if (event.target === modal) close(); });
+      document.addEventListener("keydown", event => {
+        if (!modal.classList.contains("is-open")) return;
+        if (event.key === "Escape") close();
+        if (event.key === "ArrowLeft") show(current - 1);
+        if (event.key === "ArrowRight") show(current + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
