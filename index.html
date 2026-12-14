@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b2143">
   <meta name="description" content="Entenda Nominativ, Akkusativ, Dativ e Genitiv com explicações em português, exemplos práticos e exercícios. Guia visual de gramática alemã para brasileiros.">
+  <link rel="canonical" href="https://gilsonsp.github.io/os-4-casos-alemao-hotmart/">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Os 4 Casos do Alemão | Guia Visual para Brasileiros">
+  <meta property="og:description" content="Entenda Nominativ, Akkusativ, Dativ e Genitiv com explicações em português, exemplos práticos e exercícios. E-book digital por R$ 14,90 com 2 bônus.">
+  <meta property="og:url" content="https://gilsonsp.github.io/os-4-casos-alemao-hotmart/">
+  <meta property="og:image" content="https://gilsonsp.github.io/os-4-casos-alemao-hotmart/assets/capa-os-4-casos.png">
   <title>Os 4 Casos do Alemão | Gramática Essencial para Brasileiros</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,6 +63,9 @@
     .learn-icon svg{width:54px;height:54px;display:block;fill:none;stroke:currentColor;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
     .learn-item strong{display:block;line-height:1.25;margin-top:0;max-width:230px;font-size:15px}
     @media(min-width:801px){.learn-item{min-height:128px}.learning{padding:28px 30px}.learning h2{margin-bottom:24px}}
+    .author-note{margin:0 auto 38px;padding:22px 24px;max-width:850px;border:1px solid #ffffff35;border-radius:16px;background:linear-gradient(135deg,#102d58,#0b2143);color:#e0e8f3}
+    .author-note h2{font-family:Montserrat,sans-serif;color:var(--yellow);font-size:21px;line-height:1.2;margin:0 0 8px}
+    .author-note p{margin:0;font-size:15px;line-height:1.65}
     .guarantee{display:flex;align-items:center;justify-content:flex-start;gap:25px;padding:4px 0 38px;max-width:850px}
     .seal{display:block;width:128px;height:107px;flex:0 0 128px;object-fit:contain;filter:drop-shadow(0 5px 8px #0005)}
     .guarantee-copy{flex:1}
@@ -120,8 +129,13 @@
     @media(max-width:600px){.faq-section{padding:48px 0 54px}.faq-inner{width:calc(100% - 30px)}.faq-intro{margin-bottom:28px}.faq-item summary{padding:18px;font-size:15px}.faq-answer{padding:0 18px 18px;font-size:14px}}
     footer{border-top:1px solid #ffffff24;padding:20px 0 28px;text-align:center;color:#aebdd2;font-size:12px}
     @media(max-width:900px){
-      .sales-layout{grid-template-columns:1fr;gap:22px}
-      .checkout-sticky{position:static;grid-row:2}
+      /* No celular, o checkout aparece logo após a apresentação principal,
+         antes dos detalhes, bônus e prévias do material. */
+      .sales-layout{display:flex;flex-direction:column;gap:22px}
+      .sales-content{display:contents}
+      .hero{order:1;width:100%}
+      .checkout-sticky{order:2;position:static;width:100%;align-self:stretch;padding:0 0 12px}
+      .sales-content > *:not(.hero){order:3;width:100%}
       .checkout-card{max-width:680px}
     }
     @media(max-width:800px){
@@ -169,6 +183,11 @@
     .bonus-card p{margin:0;color:#43516a;font-size:14px;line-height:1.4}
     @media(max-width:800px){.bonus-section{padding:22px 18px}.bonus-grid{grid-template-columns:1fr}.bonus-card{min-height:96px}}
 
+    /* Checkout abaixo da apresentação principal em computador e celular. */
+    .sales-layout{display:block!important;max-width:1180px}
+    .sales-content{display:block!important;width:100%;min-width:0}
+    .checkout-sticky{position:static!important;top:auto!important;width:100%;padding:0 0 26px;margin:0 auto 20px}
+    .checkout-card{max-width:680px;margin:0 auto}
   </style>
 </head>
 <body>
@@ -201,6 +220,17 @@
         <p class="price-note">Apenas <strong>R$ 14,90</strong></p>
       </div>
     </section>
+
+    <aside class="checkout-area checkout-sticky" id="comprar" aria-label="Checkout seguro Hotmart">
+      <div class="checkout-card">
+        <h2>Garanta seu ebook</h2>
+        <p class="checkout-price">Apenas <span>R$ 14,90</span></p>
+        <p class="checkout-sub">Preencha seus dados abaixo para concluir sua compra com segurança.</p>
+        <div id="inline_checkout" class="hotmart-embed" aria-live="polite">
+          <p style="padding:18px;text-align:center;color:#526071">Carregando checkout seguro da Hotmart…</p>
+        </div>
+      </div>
+    </aside>
 
     <div class="wrap">
       <div class="banner">Chegou a hora de entender os 4 casos do alemão sem decorar tabelas intermináveis!</div>
@@ -265,6 +295,11 @@
       </div>
     </section>
 
+    <section class="wrap author-note" aria-label="Sobre o autor">
+      <h2>Sobre o autor</h2>
+      <p>O guia foi desenvolvido por um professor que estudou alemão do nível A1 ao C1 na BIBIS, em Bielefeld, na Alemanha, trabalhou utilizando o idioma e também ensinou alemão em escolas de idiomas em São Paulo, do nível A1 ao B2. Essa experiência está por trás das explicações em português e dos exemplos pensados para brasileiros.</p>
+    </section>
+
     <section class="wrap guarantee">
       <img class="seal" src="assets/selo-garantia-7-dias.png" alt="Garantia de 7 dias incondicional">
       <div class="guarantee-copy">
@@ -274,16 +309,6 @@
     </section>
 
     </div><!-- /.sales-content -->
-    <aside class="checkout-area checkout-sticky" id="comprar" aria-label="Checkout seguro Hotmart">
-      <div class="checkout-card">
-        <h2>Garanta seu ebook</h2>
-        <p class="checkout-price">Apenas <span>R$ 14,90</span></p>
-        <p class="checkout-sub">Preencha seus dados abaixo para concluir sua compra com segurança.</p>
-        <div id="inline_checkout" class="hotmart-embed" aria-live="polite">
-          <p style="padding:18px;text-align:center;color:#526071">Carregando checkout seguro da Hotmart…</p>
-        </div>
-      </div>
-    </aside>
     </div><!-- /.sales-layout -->
 
 
